@@ -1,0 +1,16 @@
+.thumbnail-image {
+  height: 50px;
+  width: 50px;
+  margin: 4px;
+}
+.list-item {
+  list-style-type: none;
+}
+
+@media (min-width: 768px) {
+  .thumbnail-image {
+    height: 140px;
+    width: 140px;
+    margin: 5px;
+  }
+}

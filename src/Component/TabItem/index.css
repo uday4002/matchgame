@@ -1,0 +1,24 @@
+.tab-name {
+  font-size: 16px;
+  font-weight: bold;
+  font-family: Roboto;
+  color: #ffffff;
+  margin-right: 32px;
+  background-color: transparent;
+  border-width: 0px;
+}
+.active-tab-item {
+  color: #fec653;
+  border-bottom: 2px solid #fec653;
+}
+.list-item {
+  list-style-type: none;
+}
+@media (min-width: 768px) {
+  .tab-name {
+    font-size: 32px;
+  }
+  .active-tab-item {
+    border-bottom: 4px solid #fec653;
+  }
+}
